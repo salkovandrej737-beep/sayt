@@ -1,0 +1,209 @@
+body{
+    margin:0px;
+}
+#zagalovok {
+    
+    margin-top: 20px;
+    margin-bottom: 20px;
+    
+    display: flex;
+    
+    padding-left: 30px;
+    padding-top: 10px;
+    padding-bottom: 5px;
+    background-color: rgba(230, 230, 230, 0.904);
+    color: white;
+span {
+    color : black;
+    padding-top: 10px;
+    
+    
+}
+
+    p{
+        color: black;
+    }
+    h1{
+        font-family: "Pacifico", cursive;
+        font-weight: 400;
+        font-style: normal;
+        padding-left: 10px;
+        color: #000000;
+        font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+        margin-top: 33px;
+    }
+    
+    font-weight: 100;
+    font-style: normal;
+    #logo {
+        
+        border-radius: 50%;
+        border: 1px solid rgb(0, 0, 0);
+         
+        margin-right: 10px;
+        margin-left: 10px;  
+        width: 100px;
+        height: 100px;
+    }
+    
+}
+#example {
+    position: absolute; 
+    right: 70px;
+}
+
+
+    
+ul{
+    margin-top: 0px;
+    display: flex;
+        
+    justify-content: space-around;
+    list-style-type: none;
+    background-color: rgba(230, 230, 230, 0.904);
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+ 
+
+h2{
+    text-align: center;
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+#kokak {
+    display: flex;
+    justify-content: space-around;
+    list-style-type: none;
+    
+    background: linear-gradient(15deg, rgba(0, 0, 0, 0), rgba(230, 230, 230, 0.904), rgba(0, 0, 0, 0));
+    font-family: "Pacifico", cursive;
+    p{
+        font-size: 20px;
+        color: rgb(0, 0, 0);
+        padding-left: 25px;
+    }
+
+}
+
+button {
+display: inline-block;
+padding: 10px 40px;
+background-color: #000000;
+color: white;
+transition: transform .4s;
+text-decoration: none;
+border-radius: 15px;
+font-family: Arial, sans-serif;
+font-size: 12px;
+border: none ;
+}
+
+#btn1:hover {
+background-color: #83008a;
+transform: scale(1.2);
+}
+#btn2:hover {
+background-color: rgb(3, 0, 202);
+transform: scale(1.2);
+}
+#btn3:hover {
+background-color: rgb(11, 255, 3);
+transform: scale(1.2);
+}
+#btn4:hover {
+background-color: rgb(226, 158, 10);
+transform: scale(1.2);
+}
+#btn5:hover {
+background-color: rgb(235, 13, 13);
+transform: scale(1.2);
+}
+button:active {
+    transform: translateY(0);
+}
+body {
+    background-image: url(https://i.pinimg.com/736x/b4/d6/24/b4d62411961f677bbafb1897d46169dd.jpg);
+        
+}
+#neznay {
+    background-color: rgba(230, 230, 230, 0.904);
+    h2 {
+        font-size: 35px;
+    }
+}
+
+span {
+  display: flex;          /* включаем flex */
+  align-items: center;    /* выравниваем по вертикали */
+  gap: 5px;               /* небольшой отступ между иконкой и текстом */
+}
+#phone {
+  width: 20px;            /* размер иконки (можно настроить под себя) */ 
+}
+#email {
+    width: 20px; /* Ширина иконки */   
+}
+#adres {
+    width: 21px; /* Ширина иконки */
+}
+
+.slider-container {
+    position: relative;
+    max-width: 600px;
+    overflow: hidden;
+    border-radius: 50px;
+    box-shadow: 0 0 10px rgba(0,0,0,.2);
+    margin: 20px 0 20px 20px;
+}
+
+.slides {
+    display: flex;
+    transition: transform .5s ease-in-out;
+}
+
+.slides img {
+    min-width: 100%;
+    object-fit: cover;
+}
+
+.arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-13%);
+    background-color: rgba(0,0,0,0.5); /* полупрозрачный тёмный фон */
+    color: white;                       /* белый текст */
+    padding: 10px 15px;                 /* внутренний отступ */
+    border-radius: 50%;                 /* круглая форма */
+    cursor: pointer;                    /* указатель мыши */
+    z-index: 1;
+    user-select: none;
+    transition: background-color 0.3s;  /* плавный эффект при наведении */
+    line-height: 0;
+}
+
+.arrow:hover {
+    background-color: rgba(0,0,0,0.8);  /* немного темнее при наведении */
+}
+
+.prev {
+    left: 10px;                         /* кнопка назад слева */
+}
+
+.next {
+    right: 10px;                        /* кнопка вперёд справа */
+}
+
+.prev {
+    left: 0;
+}
+.next {
+    right: 0;
+}
+
+
+
+
+
+
